@@ -1,0 +1,12 @@
+Step-01: Download Oracle SQL Developer 24.3.1 From the Below Link
+Please Download Windows 64-bit with JDK 17 included
+https://www.oracle.com/bd/database/sqldeveloper/technologies/download/
+
+
+Step-02: Now Extract the Downloaded Zip File
+
+
+Step-03: Go to Extracted Folder and Double Click to Open Oracle SQL Developer 24.3.1
+
+
+Step-04: To Connect a User of Oracle Database 23ai Free Please Follow the Guided Step in Video
